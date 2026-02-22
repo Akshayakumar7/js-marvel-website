@@ -20,6 +20,7 @@ export default function Features() {
           </p>
 
           {/* Stats */}
+           {/* Stats */}
           <div className="grid grid-cols-3 gap-6">
             <div>
               <h3 className="text-2xl font-bold text-black">8K+</h3>
